@@ -56,6 +56,8 @@ function updateHtmlFiles(dataPath = path.join(__dirname, 'data.json')) {
         if (data.contact_whatsapp && data.contact_whatsapp.trim()) {
             $('.dyn-contact-whatsapp-link').attr('href', 'https://wa.me/90' + data.contact_whatsapp.replace(/\D/g, '').replace(/^90/, ''));
             $('.dyn-contact-whatsapp-link').css('display', 'flex');
+            // Görünümü değişmeden yalnızca adresi güncellenen WhatsApp butonları
+            $('.dyn-whatsapp-href').attr('href', 'https://wa.me/90' + data.contact_whatsapp.replace(/\D/g, '').replace(/^90/, ''));
         } else {
             $('.dyn-contact-whatsapp-link').css('display', 'none');
         }

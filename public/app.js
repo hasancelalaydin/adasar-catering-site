@@ -88,6 +88,8 @@ document.addEventListener('DOMContentLoaded', function() {
                     el.href = waLink;
                     el.style.display = 'flex';
                 });
+                // Görünümü değişmeden yalnızca adresi güncellenen WhatsApp butonları
+                document.querySelectorAll('.dyn-whatsapp-href').forEach(el => el.href = waLink);
             } else {
                 document.querySelectorAll('.dyn-contact-whatsapp-link').forEach(el => el.style.display = 'none');
             }

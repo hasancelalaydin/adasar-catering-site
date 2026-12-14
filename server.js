@@ -23,6 +23,8 @@ const PRIVATE_DIR = process.env.PRIVATE_DIR || '/private';
 const USE_PRIVATE = fs.existsSync(PRIVATE_DIR);
 const DATA_PATH = path.join(USE_PRIVATE ? PRIVATE_DIR : __dirname, 'data.json');
 
+console.log('Panel verileri burada tutuluyor:', DATA_PATH, USE_PRIVATE ? '(kalıcı)' : '(kalıcı değil)');
+
 if (!ADMIN_PASSWORD) {
     console.warn('UYARI: ADMIN_PASSWORD tanımlı değil, yönetim paneli girişi kapalı. .env dosyasını kontrol edin.');
 }

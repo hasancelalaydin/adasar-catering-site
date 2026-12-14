@@ -6,7 +6,7 @@ function updateHtmlFiles(dataPath = path.join(__dirname, 'data.json')) {
     if (!fs.existsSync(dataPath)) return;
     const data = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
 
-    const files = ['anasayfa.html', 'hizmetlerimiz.html', 'menuler.html', 'iletisim.html'];
+    const files = ['anasayfa.html', 'hizmetlerimiz.html', 'menuler.html', 'iletisim.html', 'cerez-politikasi.html'];
     
     files.forEach(file => {
         const filePath = path.join(__dirname, 'public', file);

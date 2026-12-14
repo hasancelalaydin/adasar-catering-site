@@ -41,7 +41,8 @@
         banner.setAttribute('aria-label', 'Çerez tercihleri');
         banner.innerHTML =
             '<p class="cookie-banner-text">Reklamlarımızın etkisini ölçmek için Meta (Facebook / Instagram) çerezlerini kullanmak istiyoruz. ' +
-            'Kabul ederseniz bu çerezler etkinleşir; reddederseniz site aynı şekilde çalışmaya devam eder.</p>' +
+            'Kabul ederseniz bu çerezler etkinleşir; reddederseniz site aynı şekilde çalışmaya devam eder. ' +
+            '<a href="/cerez-politikasi">Ayrıntılı bilgi</a></p>' +
             '<div class="cookie-banner-actions">' +
             '<button type="button" class="cookie-btn cookie-btn-reject">Reddet</button>' +
             '<button type="button" class="cookie-btn cookie-btn-accept">Kabul Et</button>' +

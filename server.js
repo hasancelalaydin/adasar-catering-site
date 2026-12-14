@@ -77,7 +77,7 @@ app.get('/', (req, res) => {
 
 // Temiz adresler: /menuler gibi adresler sayfayı açar,
 // eski .html adresleri ile sonunda / olanlar kalıcı olarak temiz adrese yönlendirilir
-app.get(/^\/(anasayfa|hizmetlerimiz|menuler|iletisim)(\.html|\/)?$/, (req, res) => {
+app.get(/^\/(anasayfa|hizmetlerimiz|menuler|iletisim|cerez-politikasi)(\.html|\/)?$/, (req, res) => {
     const page = req.params[0];
     if (page !== 'anasayfa' && !req.params[1]) {
         return res.sendFile(path.join(PUBLIC_DIR, page + '.html'));

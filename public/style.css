@@ -1157,6 +1157,11 @@ ul {
     flex: 1;
 }
 
+.cookie-banner-text a {
+    color: inherit;
+    text-decoration: underline;
+}
+
 .cookie-banner-actions {
     display: flex;
     gap: 10px;

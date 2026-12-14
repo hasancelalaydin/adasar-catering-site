@@ -38,7 +38,8 @@ function updateHtmlFiles(dataPath = path.join(__dirname, 'data.json')) {
         
         if (data.contact_phone && data.contact_phone.trim()) {
             $('.dyn-contact-phone').text(data.contact_phone);
-            $('.dyn-contact-phone-link').attr('href', 'tel:+' + data.contact_phone.replace(/\D/g, ''));
+            // 0535... gibi yazılan numara uluslararası biçime (+90535...) çevrilir
+            $('.dyn-contact-phone-link').attr('href', 'tel:+90' + data.contact_phone.replace(/\D/g, '').replace(/^90/, '').replace(/^0/, ''));
             $('.dyn-contact-phone').closest('.footer-contact-item').css('display', 'flex');
         } else {
             $('.dyn-contact-phone').closest('.footer-contact-item').css('display', 'none');

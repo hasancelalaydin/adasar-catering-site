@@ -38,7 +38,8 @@ document.addEventListener('DOMContentLoaded', function() {
                     el.innerText = data.contact_phone;
                     if(el.closest('.footer-contact-item')) el.closest('.footer-contact-item').style.display = 'flex';
                 });
-                const phoneLink = 'tel:+' + data.contact_phone.replace(/\D/g, '');
+                // 0535... gibi yazılan numara uluslararası biçime (+90535...) çevrilir
+                const phoneLink = 'tel:+90' + data.contact_phone.replace(/\D/g, '').replace(/^90/, '').replace(/^0/, '');
                 document.querySelectorAll('.dyn-contact-phone-link').forEach(el => el.href = phoneLink);
             } else {
                 document.querySelectorAll('.dyn-contact-phone').forEach(el => {
